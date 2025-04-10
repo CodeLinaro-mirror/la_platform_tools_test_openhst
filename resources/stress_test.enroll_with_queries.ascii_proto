@@ -1,29 +1,29 @@
 description: "Simple script that plays Voice Match Phrases to enroll"
 
-# First phrase: Ok Google, what’s the weather tomorrow?
+# First phrase: Hey Google, help me write a thank you note.
 step {
-  audio_file : "okg-us-female-whats-the-weather-tomorrow.wav"
+  audio_file : "heyg-us-female-help-me-write-a-thank-you-note.wav"
   audio_file_sample_rate : 24000
   delay_after : 10
 }
 
-# Second phrase: Ok Google, remind me to water my plants every Monday.
+# Second phrase: Hey Google, what's the weather tomorrow?
 step {
-  audio_file : "okg-us-female-remind-me-to-water-my-plants-every-monday.wav"
+  audio_file : "heyg-us-female-whats-the-weather-tomorrow.wav"
   audio_file_sample_rate : 24000
   delay_after : 10
 }
 
-# Third phrase: Hey Google, make a call.
+# Third phrase: Ok Google, explain how a rainbow is formed.
 step {
-  audio_file : "heyg-us-female-make-a-call.wav"
+  audio_file : "okg-us-female-explain-how-a-rainbow-is-formed.wav"
   audio_file_sample_rate : 24000
   delay_after : 10
 }
 
-# Fourth phrase: Hey Google, set a timer for 5 minutes.
+# Fourth phrase: Ok Google, set a timer for 5 minutes.
 step {
-  audio_file : "heyg-us-female-set-a-timer-for-5-minutes.wav"
+  audio_file : "okg-us-female-set-a-timer-for-5-minutes.wav"
   audio_file_sample_rate : 24000
   delay_after : 10
 }
